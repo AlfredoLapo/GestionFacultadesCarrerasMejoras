@@ -11,4 +11,6 @@ public class GestionFacultadesCarrerasIdentityContext(
     public DbSet<Carrera> Carrera { get; set; } = default!;
 
     public DbSet<Facultad> Facultad { get; set; } = default!;
+
+    public DbSet<PreinscripcionCarrera> PreinscripcionCarrera { get; set; } = default!;
 }
